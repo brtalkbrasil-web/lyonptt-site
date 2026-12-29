@@ -1,0 +1,65 @@
+$pasta = Get-ChildItem -Path $env:USERPROFILE -Recurse -Directory -Filter "site-lyonptt" -ErrorAction SilentlyContinue | Select-Object -First 1
+if (-not $pasta) { $pasta = New-Item -Path "$env:USERPROFILE\Desktop\site-lyonptt" -ItemType Directory -Force }
+$arquivo = Join-Path $pasta.FullName "index.html"
+$conteudo = Get-Content -Path $arquivo -Raw -Encoding UTF8
+$conteudo = $conteudo -replace 'contato@lyonptt\.com\.br', 'suporte@lyonptt.com.br'
+$caixaDownload = @'
+<div style="max-width:420px;margin:20px auto 0;background:#0b1620;border:1px solid #5E9C76;border-radius:12px;padding:20px;">
+  <input id="lyonPassInput" type="text" placeholder="Digite a senha de acesso" style="width:100%;padding:12px;border-radius:8px;border:1px solid #243b4d;background:#050C12;color:#fff;font-size:1rem;margin-bottom:12px;text-align:center;">
+  <button id="lyonBtnDownload" onclick="baixarAppLyonGlobal()" class="btn-download" style="width:100%;cursor:pointer;">BAIXAR APLICATIVO OFICIAL</button>
+  <p id="lyonFeedback" style="margin-top:12px;font-size:0.95rem;font-weight:bold;min-height:22px;"></p>
+</div>
+'@
+$conteudo = $conteudo -replace '<a href="https://github\.com"[^>]*>BAIXAR APLICATIVO OFICIAL</a>', $caixaDownload
+$script = @'
+<script>
+const SUPABASE_URL = "https://supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_os2tgt7PtIOeNl4ycagxeQ_Pr3k60ov";
+function detectarDispositivoCompleto() {
+  const ua = (navigator.userAgent || navigator.vendor || window.opera || "").toLowerCase();
+  if (/iphone|ipad|ipod/.test(ua) && !window.MSStream) return { os: "ios", label: "iOS (iPhone/iPad)" };
+  if (/android/.test(ua)) {
+    if (/armv7|armeabi|x86[^_]|android\s[4567]\./.test(ua) && !/arm64|aarch64|x86_64/.test(ua)) return { os: "android_32", label: "Android 32-BIT" };
+    if (/arm64|aarch64|x86_64/.test(ua)) return { os: "android_64", label: "Android 64-BIT" };
+    return { os: "android_univ", label: "Android Universal (32/64-BIT)" };
+  }
+  return { os: "desktop", label: "Desktop" };
+}
+async function baixarAppLyonGlobal() {
+  const feedback = document.getElementById("lyonFeedback");
+  const btn = document.getElementById("lyonBtnDownload");
+  const senha = document.getElementById("lyonPassInput").value.trim();
+  const disp = detectarDispositivoCompleto();
+  if (disp.os === "desktop") { feedback.style.color = "#FF5252"; feedback.innerText = "Download disponivel apenas pelo celular Android ou iOS."; return; }
+  if (!senha) { feedback.style.color = "#FF5252"; feedback.innerText = "Digite a senha de acesso."; return; }
+  btn.disabled = true; feedback.style.color = "#1DE9B6"; feedback.innerText = "Validando senha e preparando instalador...";
+  try {
+    const resp = await fetch(`${SUPABASE_URL}/rest/v1/rpc/consumir_codigo_lote_apk`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "apikey": SUPABASE_ANON_KEY, "Authorization": `Bearer ${SUPABASE_ANON_KEY}` },
+      body: JSON.stringify({ p_code: senha })
+    });
+    const data = await resp.json();
+    if (data && data.ok) {
+      feedback.style.color = "#1DE9B6";
+      feedback.innerText = `Senha aceita! (${data.uses_count}/${data.max_uses} vagas). Baixando ${disp.label}...`;
+      let urlFinal = data.android_universal_url;
+      if (disp.os === "ios") urlFinal = data.ios_url;
+      else if (disp.os === "android_32") urlFinal = data.android_32bit_url;
+      else if (disp.os === "android_64") urlFinal = data.android_64bit_url;
+      window.location.href = urlFinal;
+    } else {
+      feedback.style.color = "#FF5252";
+      feedback.innerText = (data && data.msg) ? data.msg : "Senha invalida ou expirada.";
+    }
+  } catch (err) {
+    feedback.style.color = "#FF5252";
+    feedback.innerText = "Erro de conexao. Tente novamente.";
+  } finally { btn.disabled = false; }
+}
+</script>
+</body>
+'@
+$conteudo = $conteudo -replace '</body>', $script
+[System.IO.File]::WriteAllText($arquivo, $conteudo, [System.Text.Encoding]::UTF8)
+Start-Process $arquivo

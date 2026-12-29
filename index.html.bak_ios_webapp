@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LYON PUSH TO TALK - Radio Virtual Brasil e Mundial</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Arial, sans-serif; }
+    body { background-color: #050C12; color: #e6edf3; line-height: 1.6; }
+    header { background: linear-gradient(180deg, #0b1822 0%, #050C12 100%); border-bottom: 1px solid #1e3a2f; padding: 45px 20px; text-align: center; }
+    .logo-app { width: 165px; height: 165px; object-fit: cover; border-radius: 50%; border: 3px solid #d4af37; box-shadow: 0 0 30px rgba(94, 156, 118, 0.4); margin-bottom: 18px; background: #fff; }
+    header h1 { color: #d4af37; font-size: 2.2rem; letter-spacing: 2px; text-transform: uppercase; }
+    header .subtitle { color: #5E9C76; font-weight: bold; font-size: 1rem; letter-spacing: 3px; margin-top: 5px; }
+    header p.desc { max-width: 680px; margin: 18px auto 28px; color: #b0bec5; font-size: 1.05rem; }
+    .btn-download { display: inline-block; background: #5E9C76; color: #050C12; font-weight: 800; text-decoration: none; padding: 16px 38px; border-radius: 10px; font-size: 1.1rem; letter-spacing: 1px; border: 1px solid #7bc496; box-shadow: 0 4px 20px rgba(94, 156, 118, 0.35); transition: 0.2s; }
+    .btn-download:hover { background: #7bc496; transform: translateY(-2px); }
+    main { max-width: 1050px; margin: 0 auto; padding: 40px 20px; }
+    h2.section-title { text-align: center; color: #d4af37; font-size: 1.6rem; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1.5px; }
+    p.section-sub { text-align: center; color: #8b9bb4; margin-bottom: 35px; font-size: 0.98rem; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-bottom: 60px; }
+    .card { background: #0b1620; border: 1px solid #1b2e3c; border-radius: 12px; padding: 24px; transition: 0.2s; }
+    .card:hover { border-color: #5E9C76; }
+    .card h3 { color: #5E9C76; margin-bottom: 10px; font-size: 1.15rem; }
+    .card p { color: #b0bec5; font-size: 0.95rem; }
+    .screens-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; margin-bottom: 60px; }
+    .screen-item { background: #0b1620; border: 1px solid #1b2e3c; border-radius: 12px; padding: 12px; text-align: center; }
+    .screen-item img { width: 100%; height: 430px; object-fit: cover; object-position: top; border-radius: 8px; border: 1px solid #243b4d; background: #070f16; }
+    .screen-item span { display: block; margin-top: 10px; color: #d4af37; font-size: 0.92rem; font-weight: 600; }
+    .legal-section { max-width: 850px; margin: 0 auto 40px; }
+    details { background: #0b1620; border: 1px solid #1b2e3c; border-radius: 10px; margin-bottom: 14px; overflow: hidden; }
+    summary { padding: 18px 20px; cursor: pointer; font-weight: bold; color: #e6edf3; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+    summary::-webkit-details-marker { display: none; }
+    summary:hover { background: #10202e; }
+    summary span.badge { background: #163326; color: #5E9C76; border: 1px solid #5E9C76; padding: 4px 10px; border-radius: 6px; font-size: 0.8rem; }
+    .legal-content { padding: 20px; border-top: 1px solid #1b2e3c; color: #b0bec5; font-size: 0.92rem; white-space: pre-line; background: #070f16; }
+    footer { background: #081118; border-top: 1px solid #1b2e3c; text-align: center; padding: 30px 20px; color: #7b8c9e; font-size: 0.9rem; }
+    footer a { color: #5E9C76; text-decoration: none; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" onerror="this.onerror=null;this.src='logo.jpg';" alt="Logo Lyon Push To Talk" class="logo-app">
+    <h1>LYON PUSH TO TALK</h1>
+    <div class="subtitle">AMATEUR RADIO VIRTUAL - BRASIL E MUNDIAL</div>
+    <p class="desc">Comunicacao tatica instantanea estilo radio comunicador (PTT), salas globais com traducao em tempo real, mapa GPS de estacoes e telegrafia em Codigo Morse (CW).</p>
+    <div style="max-width:460px;margin:20px auto 0;background:#0b1620;border:1px solid #5E9C76;border-radius:12px;padding:22px;text-align:center;">
+  <span style="display:inline-block;background:#1DE9B620;color:#1DE9B6;border:1px solid #1DE9B650;padding:4px 12px;border-radius:20px;font-size:0.8rem;font-weight:bold;letter-spacing:1px;margin-bottom:10px;">
+    ACESSO EXCLUSIVO • 100 PRIMEIROS USUÁRIOS
+  </span>
+  <p style="color:#E0F2F1;font-size:1rem;margin-bottom:14px;line-height:1.5;">
+    Baixe o aplicativo oficial abaixo e use a senha especial de lançamento dentro do app:<br>
+    <span style="display:inline-block;margin-top:10px;padding:6px 22px;background:#050C12;border:1px dashed #1DE9B6;border-radius:8px;color:#1DE9B6;font-size:1.45rem;font-weight:bold;letter-spacing:3px;">2027</span><div style="margin-top:12px;padding:11px 12px;border:2px solid #FFD600;border-radius:8px;color:#FFD600;font-size:0.86rem;line-height:1.45;animation:lyonBoxBlink 1.1s infinite;"><strong>ATENÇÃO:</strong> Depois de baixar o app, preencha seu <strong>nome de operador</strong>, <strong>telefone</strong>, <strong>senha</strong> e <strong>contrasenha</strong>. Quando o app pedir o código enviado por e-mail, <strong>digite 2027</strong> diretamente. <strong>Não aguarde e-mail</strong>, pois o seu código de acesso já é <strong>2027</strong>.</div><style>@keyframes lyonBoxBlink{0%,100%{border-color:#FFD600;background:#FFD60024;box-shadow:0 0 10px #FFD60055}50%{border-color:#FFD60040;background:#FFD60008;box-shadow:none}}</style>
+  </p>
+  <div style="background:#050C12;border:1px solid #243b4d;border-radius:8px;padding:10px;margin-bottom:16px;">
+    <span style="color:#B0BEC5;font-size:0.85rem;display:block;">Vagas restantes com esta senha:</span>
+    <strong id="lyonVagasRestantes" style="color:#1DE9B6;font-size:1.25rem;">100 de 100 disponíveis</strong>
+  </div>
+  <a href="https://github.com/brtalkbrasil-web/brtalk-releases/releases/download/v1.1.0/LYON-PUSH-TOTALK.release.apk" target="_blank" class="btn-download" style="display:block;width:100%;box-sizing:border-box;text-decoration:none;">BAIXAR APLICATIVO OFICIAL</a>
+</div></header>
+  <main>
+    <h2 class="section-title">Recursos e Diferenciais</h2>
+    <p class="section-sub">Tecnologia de radiocomunicacao digital projetada para operadores no Brasil e no mundo</p>
+    <section class="features">
+      <div class="card"><h3>Idioma Nativo Automatico</h3><p>Ao selecionar a bandeira do seu pais na ativacao, o aplicativo ja abre configurado no idioma de sua terra natal, conectando operadores de dezenas de paises.</p></div>
+      <div class="card"><h3>Sala Voz Global Multi-Idiomas</h3><p>Fale no seu idioma e comunique-se com estacoes internacionais atraves da traducao simultanea integrada na Sala Voz Global.</p></div>
+      <div class="card"><h3>Telegrafia e Codigo Morse (CW)</h3><p>Salas dedicadas de CW com manipulador Vertical e Iambico (Dit/Dah), ajuste de velocidade (WPM) e tradutor escrito em tempo real.</p></div>
+      <div class="card"><h3>TX PTT e Botao Flutuante</h3><p>Transmissao instantanea com opcao de Trava PTT de 60 segundos e modo PTT Flutuante com transparencia ajustavel para usar sobre outros apps.</p></div>
+      <div class="card"><h3>Mapa GPS e Salas Privadas</h3><p>Visualize estacoes ativas no mapa em modo rua ou satelite, adicione amigos pelo ID e converse no chat privado com total praticidade.</p></div>
+      <div class="card"><h3>Painel do Operador e Audio</h3><p>Acesse o Menu interno para calibrar volumes de recepcao (RX), transmissao (TX), intensidade do microfone, filtro anti-distorcao e tela sempre ligada.</p></div>
+    </section>
+    <h2 class="section-title">Conheca o Aplicativo</h2>
+    <p class="section-sub">Interface escura de alto contraste inspirada em equipamentos profissionais de radio</p>
+    <section class="screens-grid">
+      <div class="screen-item"><img src="tela1.png" onerror="this.onerror=null;this.src='tela1.jpg';" alt="Tela 1"><span>Radio Virtual e TX PTT</span></div>
+      <div class="screen-item"><img src="tela2.png" onerror="this.onerror=null;this.src='tela2.jpg';" alt="Tela 2"><span>Idioma pelo Pais de Origem</span></div>
+      <div class="screen-item"><img src="tela3.png" onerror="this.onerror=null;this.src='tela3.jpg';" alt="Tela 3"><span>Mapa GPS de Estacoes</span></div>
+      <div class="screen-item"><img src="tela4.png" onerror="this.onerror=null;this.src='tela4.jpg';" alt="Tela 4"><span>Sala Voz Global Multi-Idiomas</span></div>
+      <div class="screen-item"><img src="tela5.png" onerror="this.onerror=null;this.src='tela5.jpg';" alt="Tela 5"><span>Manipulador Morse (CW)</span></div>
+      <div class="screen-item"><img src="tela6.png" onerror="this.onerror=null;this.src='tela6.jpg';" alt="Tela 6"><span>Painel do Operador e Calibragem</span></div>
+    </section>
+    <h2 class="section-title">Regras, Privacidade e Termos</h2>
+    <p class="section-sub">Clique em cada documento abaixo para ler as normas oficiais da rede Lyon Push To Talk</p>
+    <section class="legal-section">
+      <details>
+        <summary>1. Regras de Conduta do Aplicativo <span class="badge">LER</span></summary>
+        <div class="legal-content">REGRAS OFICIAIS DE CONDUTA - REDE LYON PUSH TO TALK MUNDIAL
+
+1. RESPEITO MUTUO E DISCIPLINA DE RADIO:
+E terminantemente proibido utilizar os canais de voz (PTT) ou salas de chat para proferir ofensas graves, discurso de odio, discriminacao, calunia, difamacao, assedio ou perturbacao proposital das comunicacoes (portadora maliciosa).
+
+2. USO DA GALERIA DE PERFIL (ATE 5 FOTOS):
+O operador pode armazenar ate 5 imagens obtidas diretamente da galeria de seu dispositivo. E rigorosamente vedada a publicacao de nudez, pornografia, violencia explicita, apologia a crimes, simbolos ilicitos ou imagens de terceiros sem autorizacao. Todas as imagens estao sujeitas a monitoramento preventivo e bloqueio imediato.
+
+3. PENALIDADES E REFORMATORIO:
+O descumprimento destas regras acarretara advertencia, bloqueio de galeria, perda de estrelas/conquistas, envio para a sala de Reformatorio (10) ou banimento definitivo do ID sem direito a reembolso.</div>
+      </details>
+      <details>
+        <summary>2. Termos e Condicoes Gerais de Uso <span class="badge">LER</span></summary>
+        <div class="legal-content">TERMOS E CONDICOES GERAIS DE USO - LYON PUSH TO TALK (PROPRIEDADE DE M.A.S)
+
+1. ACEITACAO INTEGRAL:
+Ao utilizar o aplicativo LYON PUSH TO TALK, o operador declara ter lido, compreendido e aceito integralmente todas as clausulas destes Termos e Condicoes.
+
+2. FUNCIONAMENTO E DISPONIBILIDADE:
+O LYON PUSH TO TALK opera como plataforma de radiocomunicacao digital tatica via internet (Push-To-Talk), dependendo da qualidade de conexao do dispositivo do usuario. O sistema reserva-se o direito de atualizar versoes, ajustar tempos de transmissao por sala e gerenciar capacidades operacionais.
+
+3. PROPRIEDADE INTELECTUAL:
+Todo o codigo-fonte, design vitrificado, marca LYON PUSH TO TALK, logotipos e arquitetura do sistema sao de propriedade exclusiva de M.A.S, sendo proibida qualquer engenharia reversa, copia ou redistribuicao nao autorizada.</div>
+      </details>
+    </section>
+    <section class="legal-section">
+      <details>
+        <summary>3. Lei de Protecao de Dados (LGPD) <span class="badge">LER</span></summary>
+        <div class="legal-content">POLITICA DE PRIVACIDADE E PROTECAO DE DADOS (LGPD - LEI N 13.709/2018)
+
+1. DADOS COLETADOS E FINALIDADE:
+O LYON PUSH TO TALK coleta apenas os dados estritamente necessarios para a identificacao operacional (ID, indicativo/nome, telefone vinculado, pais/fuso horario e imagens voluntariamente enviadas a galeria de perfil).
+
+2. EFEMERIDADE DAS COMUNICACOES:
+As transmissoes de voz em tempo real (PTT) nao sao armazenadas permanentemente pelo aplicativo, e as mensagens de texto das salas possuem ciclo automatico de expiracao de 24 horas.
+
+3. SIGILO E DIREITOS DO TITULAR:
+Os dados cadastrais sensiveis permanecem protegidos sob acesso restrito administrativo e criptografia de transporte. O usuario pode solicitar a atualizacao ou exclusao de seus dados a qualquer momento, ressalvadas as obrigacoes legais de guarda de registros para cooperacao com autoridades judiciais mediante ordem legal.</div>
+      </details>
+      <details>
+        <summary>4. Termo de Responsabilidade Integral do Usuario <span class="badge">LER</span></summary>
+        <div class="legal-content">DECLARACAO DE RESPONSABILIDADE EXCLUSIVA DO OPERADOR E ISENCAO DE RESPONSABILIDADE
+
+1. RESPONSABILIDADE PESSOAL, CIVIL E CRIMINAL:
+O usuario declara estar plenamente ciente de que e o UNICO E EXCLUSIVO RESPONSAVEL por todo e qualquer conteudo que falar nas transmissoes de audio (PTT), escrever nos chats publicos ou privados, exibir em suas fotos de perfil ou praticar dentro da plataforma, incluindo, mas nao se limitando a: ameacas, injurias, calunias, difamacoes, fraudes, divulgacao de dados de terceiros ou qualquer conduta ilicita.
+
+2. ISENCAO INTEGRAL DO APLICATIVO E DOS PROPRIETARIOS (M.A.S):
+O aplicativo LYON PUSH TO TALK, seus desenvolvedores e seus proprietarios (M.A.S) atuam exclusivamente como provedores de infraestrutura tecnologica de comunicacao, NAO exercendo censura previa sobre falas ao vivo e NAO assumindo qualquer responsabilidade solidaria, subsidiaria, civil, administrativa ou criminal pelos atos, palavras, imagens ou ameacas praticadas por seus usuarios.
+
+3. COOPERACAO LEGAL:
+Em caso de denuncia formal ou requisicao judicial, os registros tecnicos de identificacao do operador infrator poderao ser fornecidos as autoridades competentes para responsabilizacao individual do autor.</div>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <p><strong>LYON PUSH TO TALK</strong> - Propriedade de M.A.S - Todos os direitos reservados 2026</p>
+    <p style="margin-top:8px;">Contato oficial: <a href="mailto:suporte@lyonptt.com.br">suporte@lyonptt.com.br</a></p>
+  </footer>
+
+<script>
+async function atualizarContadorVagas() {
+  const SUPABASE_URL = "https://sybeuplipgjagmofshir.supabase.co";
+  const SUPABASE_ANON_KEY = "sb_publishable_os2tgt7PtIOeNl4ycagxeQ_Pr3k60ov";
+  const el = document.getElementById("lyonVagasRestantes");
+  try {
+    const resp = await fetch(`${SUPABASE_URL}/rest/v1/apk_batch_codes?code=eq.2027&select=uses_count,max_uses`, {
+      headers: { "apikey": SUPABASE_ANON_KEY, "Authorization": `Bearer ${SUPABASE_ANON_KEY}` }
+    });
+    const dados = await resp.json();
+    if (dados && dados.length > 0) {
+      const max = dados[0].max_uses || 100;
+      const usados = dados[0].uses_count || 0;
+      const restantes = Math.max(0, max - usados);
+      el.innerText = restantes > 0 ? `${restantes} de ${max} disponíveis` : "Vagas esgotadas (0/100)";
+      if (restantes === 0) el.style.color = "#FF5252";
+    }
+  } catch (e) {}
+}
+atualizarContadorVagas();
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
